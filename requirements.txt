@@ -1,0 +1,10 @@
+numpy
+pandas
+xarray
+netcdf4
+dask
+zarr
+scipy
+scikit-learn
+matplotlib
+copernicusmarine
